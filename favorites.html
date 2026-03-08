@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Songs - Keep on Rockin'</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Rye&family=Special+Elite&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            padding: 100px 20px 50px;
+            text-align: center;
+            border-bottom: 2px solid #9b59b6;
+        }
+        .page-header h1 {
+            color: #9b59b6;
+            font-family: 'Rye', serif;
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+        .band-content {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 0 20px;
+            line-height: 1.8;
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            color: #ccc;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 50px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-family: 'Special Elite', monospace;
+            border: 1px solid var(--accent-color);
+            padding: 10px 20px;
+            border-radius: 30px;
+            transition: all 0.3s;
+        }
+        .back-link:hover {
+            background-color: var(--accent-color);
+            color: #000;
+        }
+        .song-list {
+            list-style: none;
+            padding: 0;
+        }
+        .song-list li {
+            background: rgba(255, 255, 255, 0.05);
+            margin-bottom: 15px;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #9b59b6;
+        }
+        .song-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+        .song-artist {
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body class="fade-in">
+    <div class="page-header">
+        <h1>My Favorite Songs</h1>
+        <p style="font-size: 1.2rem; font-family: 'Special Elite', monospace;">The Ultimate Rock Playlist</p>
+    </div>
+
+    <div class="band-content">
+        <h2>Playlist</h2>
+        <p>「Free World」の精神を体現する、最高にロックなフェイバリット・ソング集です。</p>
+
+        <div class="video-container fade-in delay-1">
+            <iframe src="https://www.youtube.com/embed/PdiCJUysIT0" title="Neil Young - Rockin' in the Free World" allowfullscreen></iframe>
+        </div>
+        
+        <ul class="song-list">
+            <li>
+                <div class="song-title">Rockin' in the Free World</div>
+                <div class="song-artist">Neil Young</div>
+            </li>
+            <li>
+                <div class="song-title">Born to Run</div>
+                <div class="song-artist">Bruce Springsteen</div>
+            </li>
+            <li>
+                <div class="song-title">London Calling</div>
+                <div class="song-artist">The Clash</div>
+            </li>
+            <li>
+                <div class="song-title">Baba O'Riley</div>
+                <div class="song-artist">The Who</div>
+            </li>
+        </ul>
+
+        <div style="text-align: center;">
+            <a href="index.html#recommendations" class="back-link">← Back to Home</a>
+        </div>
+    </div>
+
+    <footer class="site-footer fade-in delay-2">
+        <p>&copy; 2026 Keep on Rockin' in the Free World. All rights reserved.</p>
+    </footer>
+</body>
+</html>
